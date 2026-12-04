@@ -1,0 +1,68 @@
+/* ==========================================
+   PERFIL DEL CLIENTE
+========================================== */
+
+.perfil-contenedor {
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 45px 20px 30px;
+}
+
+.perfil-encabezado {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.perfil-encabezado h1 {
+    margin: 8px 0 6px;
+    color: #493326;
+    font-size: 32px;
+}
+
+.perfil-encabezado p {
+    color: #82776d;
+    font-size: 14px;
+}
+
+.perfil-tarjeta {
+    margin-bottom: 24px;
+    padding: 30px;
+    border: 1px solid #e9e1d6;
+    border-radius: 16px;
+    background: #fffdf9;
+}
+
+.perfil-tarjeta h2 {
+    margin-bottom: 4px;
+    color: #493326;
+    font-size: 20px;
+}
+
+.perfil-ayuda {
+    margin-bottom: 22px;
+    color: #9a8e82;
+    font-size: 13px;
+}
+
+.perfil-tarjeta .campo small {
+    display: block;
+    margin-top: 6px;
+    color: #927b69;
+    font-size: 12px;
+}
+
+@media (max-width: 550px) {
+
+    .perfil-contenedor {
+        padding: 30px 14px 20px;
+    }
+
+    .perfil-tarjeta {
+        padding: 22px 18px;
+    }
+
+    .perfil-encabezado h1 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,228 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f5ef;
+    color: #332b25;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    border-bottom: 1px solid #e9e1d6;
+    background-color: #fffdf9;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #332b25;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.logo-icono {
+    background-color: #79543c;
+    color: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+}
+
+.encabezado-texto {
+    color: #887c70;
+    font-size: 14px;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.principal {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.bienvenida {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.etiqueta {
+    color: #9b704c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.bienvenida h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.bienvenida h1 span {
+    color: #9b704c;
+}
+
+.bienvenida p {
+    color: #82776d;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin: auto;
+}
+
+/* TARJETAS DE ACCESO */
+
+.opciones {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.tarjeta {
+    background-color: #fffdf9;
+    border: 1px solid #e9e1d6;
+    border-radius: 16px;
+    padding: 35px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(65, 45, 30, 0.08);
+}
+
+.icono {
+    font-size: 32px;
+    margin-bottom: 22px;
+}
+
+.tarjeta h2 {
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.tarjeta p {
+    color: #82776d;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+
+.boton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.boton-cliente {
+    background-color: #79543c;
+    color: white;
+}
+
+.boton-cliente:hover {
+    background-color: #60412e;
+}
+
+.boton-admin {
+    background-color: #eee7dc;
+    color: #49382b;
+}
+
+.boton-admin:hover {
+    background-color: #e2d7c8;
+}
+
+/* PIE DE PÁGINA */
+
+.pie {
+    text-align: center;
+    padding: 25px;
+    color: #9a8e82;
+    font-size: 12px;
+    margin-top: auto;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 700px) {
+
+    .encabezado {
+        padding: 18px 5%;
+    }
+
+    .encabezado-texto {
+        display: none;
+    }
+
+    .principal {
+        padding: 55px 20px;
+    }
+
+    .bienvenida h1 {
+        font-size: 32px;
+    }
+
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        padding: 25px;
+    }
+
+}
+
+/* ACCIONES DENTRO DE LAS TARJETAS */
+
+.acciones-tarjeta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.acciones-tarjeta .boton {
+    display: block;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Si hay un número impar de tarjetas, la última ocupa todo el ancho */
+@media (min-width: 701px) {
+    .opciones .tarjeta:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+    }
+}

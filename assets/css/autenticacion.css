@@ -1,0 +1,151 @@
+
+.auth-contenedor {
+    width: 100%;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.auth-tarjeta {
+    width: 100%;
+    max-width: 500px;
+    padding: 38px;
+    background: #fffdf9;
+    border: 1px solid #e9e1d6;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(65, 45, 30, 0.06);
+}
+
+.auth-encabezado {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-etiqueta {
+    color: #9b704c;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.auth-encabezado h1 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.auth-encabezado p {
+    color: #82776d;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 13px 14px;
+    border: 1px solid #ded5c9;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus {
+    border-color: #9b704c;
+    box-shadow: 0 0 0 3px rgba(155, 112, 76, 0.12);
+}
+
+.auth-boton {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+    background: #79543c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-boton:hover {
+    background: #60412e;
+}
+
+.auth-pie {
+    text-align: center;
+    margin-top: 24px;
+    color: #82776d;
+    font-size: 14px;
+}
+
+.auth-pie a {
+    color: #79543c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.mensaje {
+    padding: 13px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.mensaje-exito {
+    background: #e5f3e7;
+    color: #286238;
+}
+
+.mensaje-error {
+    background: #fbe9e6;
+    color: #a33b30;
+}
+
+@media (max-width: 550px) {
+    .auth-tarjeta {
+        padding: 25px 20px;
+    }
+}
+
+.mensaje-aviso {
+    background: #fff6e0;
+    color: #7a5a1c;
+    border: 1px solid #f0dcaa;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    text-align: left;
+    word-break: break-word;
+}
+
+.mensaje-aviso a {
+    color: #79543c;
+    font-weight: 700;
+}
+
+.auth-olvido {
+    margin: -6px 0 18px;
+    text-align: right;
+    font-size: 0.85rem;
+}
+
+.auth-olvido a {
+    color: #79543c;
+    text-decoration: none;
+}
+
+.auth-olvido a:hover {
+    text-decoration: underline;
+}
